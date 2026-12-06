@@ -123,9 +123,8 @@ Frontend runs at `http://localhost:5173` by default (or similar Vite port).
 2. **Exam Notes** → an LLM reads the chunks and generates a structured, teacher-style summary, cached for fast reloads.
 3. **Chatbot** → retrieves relevant chunks (RAG) for a question, answers in the language requested.
 4. **Teach-It-Back** → student's explanation + original source chunks are sent to the LLM for structured, encouraging feedback.
-5. **Confidence Calibration** → confidence ratings are logged alongside correctness/scores and compared over time per topic.
-6. **Heatmap** → doubt-question chunk references are counted per document and rendered as highlight intensity.
-7. **Find Books** → a topic query is sent to the Tavily API, filtered and returned as a clean list of links.
+5. **Upgrade-me** → confidence ratings are logged alongside correctness/scores and compared over time per topic.
+6. **Find Books** → a topic query is sent to the Tavily API, filtered and returned as a clean list of links.
 
 ---
 
@@ -134,7 +133,7 @@ Frontend runs at `http://localhost:5173` by default (or similar Vite port).
 - [ ] Flashcards & quiz generation from exam notes
 - [ ] Progress tracking dashboard
 - [ ] Audio/podcast-style exam notes (text-to-speech)
-- [ ] Teacher/admin dashboard for feedback and heatmap analytics
+
 
 ---
 
