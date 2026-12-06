@@ -16,8 +16,7 @@ Upload your notes, get exam-ready summaries, ask doubts in plain English (or Tam
 
 ### Novelty Features
 - **Teach-It-Back Mode** — Flips the usual AI role. Explain a topic back to the AI in your own words (typed or voice), and get gentle, structured feedback: what you got right, what you missed, and a model answer — based on the Feynman Technique.
-- **Confidence Calibration Meter** — Before revealing if a quiz/Teach-It-Back answer is correct, rate how confident you were. Over time, StudySync shows where your confidence and real performance don't match — surfacing topics you *think* you know but don't.
-- **Crowd Confusion Heatmap** — On shared documents, tracks which paragraphs generate the most doubt-questions across students and highlights them for everyone, turning individual confusion into a collective signal.
+- **Upgrade-me** — Before revealing if a quiz/Teach-It-Back answer is correct, rate how confident you were. Over time, StudySync shows where your confidence and real performance don't match — surfacing topics you *think* you know but don't.
 - **Feedback Loop** — A quick 👍/👎 on every AI-generated output (chat answers, exam notes, quiz questions, Teach-It-Back grading) to track what's working and what needs improvement.
 
 ---
