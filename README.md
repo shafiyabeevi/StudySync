@@ -138,8 +138,3 @@ Frontend runs at `http://localhost:5173` by default (or similar Vite port).
 
 ---
 
-##  Contributing
-This is currently a solo/academic project. Suggestions and issues are welcome via GitHub Issues.
-
-## 📄 License
-Specify your license here (e.g., MIT) — add a `LICENSE` file to the repo root.
